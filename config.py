@@ -1,0 +1,3 @@
+MAX_RETRIES = 4
+EXECUTION_TIMEOUT = 5
+MODEL_NAME = "openai/gpt-oss-120b"
